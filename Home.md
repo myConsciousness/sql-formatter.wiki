@@ -1,1 +1,1 @@
-Welcome to the sql-formatter wiki!
+Welcome to the SQL Formatter wiki!
